@@ -1,4 +1,4 @@
-# 💫 About Me:
+#                 I'm Md Hammad
 🔭 Currently working on collaborative web & software projects<br>👯 Looking to collaborate on full-stack web development & APIs<br>🤝 Seeking help to level up backend & programming skills<br>🌱 Learning Python, Django, JavaScript, C, C++ & modern web development<br>💬 Ask me about DSA, web dev, or programming in general<br>⚡ Fun fact: I love to badminton🎾
 
 
