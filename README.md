@@ -1,20 +1,15 @@
-# Hi there, I'm Md Hammad 👋
+<h1 align="center">Hi 👋, I'm Md Hammad</h1>
 
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      🔭 Currently working on <b>collaborative web & software projects</b><br>
-      👯 Looking to collaborate on <b>full-stack web development & APIs</b><br>
-      🤝 Seeking help to <b>level up backend & programming skills</b><br>
-      🌱 Learning <b>Python, Django, JavaScript, C, C++ & modern web development</b><br>
-      💬 Ask me about <b>DSA, web dev, or programming in general</b><br>
-      ⚡ Fun fact: I love to play <b>badminton 🏸</b>
-    </td>
-    <td width="40%" align="center" valign="top">
-      <img src="https://media1.tenor.com/m/K4i4CSjnJtgAAAAC/office-the-office.gif" alt="The Office GIF" width="100%" />
-    </td>
-  </tr>
-</table>
+<img align="right" src="https://media1.tenor.com/m/K4i4CSjnJtgAAAAC/office-the-office.gif" alt="The Office GIF" width="45%" />
+
+- 🔭 Currently working on **collaborative web & software projects**
+- 👯 Looking to collaborate on **full-stack web development & APIs**
+- 🤝 Seeking help to **level up backend & programming skills**
+- 🌱 Learning **Python, Django, JavaScript, C, C++ & modern web development**
+- 💬 Ask me about **DSA, web dev, or programming in general**
+- ⚡ Fun fact: I love to play **badminton 🏸**
+
+<br clear="right"/>
 
 ## 🌐 Socials
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/hammad.fx)
